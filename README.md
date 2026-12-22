@@ -6,7 +6,7 @@
 
 不是通用聊天机器人，也不是只生成 SQL 的 Text2SQL。
 
-[三分钟演示视频](examples/demo/v3-portfolio-demo.mp4) · [作品集案例](docs/portfolio-case-study.md) · [简历描述](docs/resume-bullets.md) · [面试表达](docs/interview-guide.md)
+[三分钟演示视频](examples/demo/v3-portfolio-demo.mp4) · [作品集案例](docs/portfolio-case-study.md)
 
 ![见数 A1 单月跨口径：实际 211、统一 220、差额 −9](docs/media/v3-a1.png)
 
@@ -207,7 +207,6 @@ scripts/
   policy_release_smoke.sh 生产 HTTPS 冒烟
 docs/
   portfolio-case-study.md 作品集案例
-  interview-guide.md      面试表达
   ...
 ```
 
